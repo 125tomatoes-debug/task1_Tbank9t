@@ -11,12 +11,6 @@
 
 ### Из командной строки
 ```powershell
-& "<путь к IDEA>\plugins\Kotlin\kotlinc\bin\kotlinc.bat" -jvm-target 1.8 `
-  -classpath "<путь к IDEA>\plugins\Kotlin\kotlinc\lib\kotlin-stdlib.jar" `
-  -d out (Get-ChildItem -Recurse -Filter *.kt src | ForEach-Object FullName)
-
-java -cp "out;<путь к IDEA>\plugins\Kotlin\kotlinc\lib\kotlin-stdlib.jar" MainKt
-```
 
 Ввод: сначала тип и имя первого робота, затем тип и имя второго (`1` — Штурмовик, `2` — Танк, `3` — Инженер).
 Во время боя: `1` — Атака, `2` — Защита, `3` — Способность (допускаются также названия действий). Неизвестная команда или повторная попытка способности выводят сообщение об ошибке и **не расходуют ход**.
